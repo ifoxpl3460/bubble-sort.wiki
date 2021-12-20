@@ -1,2 +1,2 @@
 How does it look:
-![https://imgur.com/a/ULv6xHG]
+![bubble-sort](https://i.imgur.com/qmV0664.png)
