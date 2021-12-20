@@ -1,2 +1,2 @@
 How does it look:
-![](https://imgur.com/a/ULv6xHG)
+![https://imgur.com/a/ULv6xHG]
